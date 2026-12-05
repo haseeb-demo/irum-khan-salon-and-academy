@@ -1,0 +1,9 @@
+# /Irum Khan Salon and Academy/
+
+Canonical Origin: https://haseeb-demo.github.io/irum-khan-salon-and-academy
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/irum-khan-salon-and-academy/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/irum-khan-salon-and-academy/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/irum-khan-salon-and-academy/robots.txt): Crawler rules and permissions.
